@@ -77,10 +77,10 @@ std::cout << add2(2) << "\n";
 baris ini memiliki arti menampilkan sebuah nilai pada layar, nilai tersebut didapat dengan memanggil function add dengan memasukan sebuah argument dengan nilai 2, nilai 2 tersebut masuk sebagai nilai i dalam function add2, i kemudian ditambah 2 dan dimasukan ke j, kemudian j dikembalikan. nilai J ini yang akan ditampilkan pada layar.
 
 jika program tersebut dibuat algoritma nya terlebih dahulu
-### struktur algoritma
-Judul: Algoritma Fungsi Tambah Dua
-Kamus: i,j: bilangan bulat
-Algoritma:
+### Struktur algoritma
+- Judul: Algoritma Fungsi Tambah Dua
+- Kamus: i,j: bilangan bulat
+- Algoritma:
 1. tambahkan nilai i dengan 2
 2. masukan nilai setelah ditambah ke j
 3. kembalikan nilai j
