@@ -1,11 +1,11 @@
 ## Konsolidasi File
 
-### Dengan Separator
+### Dengan Separator (TODO Ane)
 - Definisi
 - Algoritma
-TODO Ane: tulis algoritma disini
+- cpp program
 
-### Tanpa Separator
+### Tanpa Separator (TODO Vira)
 - Definisi
 - Algoritma
-TODO Vira: tulis algoritma disini
+- cpp program
