@@ -7,7 +7,7 @@
 5. Day 5 - Updating files
 6. Day 6 - Non - recursif algorithm
 7. Day 7 - Recursif algorithm
-8. Day 8 - middle examination
+8. Day 8 - middle examination / UTS
 9. Day 9 - Sorting algorithm
 10. Day 10 - Divide and conquere algorithm
 11. Day 11 - Greedy algorithm
@@ -15,4 +15,4 @@
 13. Day 13 - Branch and Bound algorithm
 14. Day 14 - Point and List concept
 15. Day 15 - Searching and Deleting List
-16. Day 16 - Final examination
+16. Day 16 - Final examination / UAS
