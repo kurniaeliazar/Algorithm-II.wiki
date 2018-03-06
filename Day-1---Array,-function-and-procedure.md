@@ -2,16 +2,15 @@
 Variable adalah sebuah tempat untuk menyimpan sebuah value atau nilai. Pada dasarnya semua variable adalah mutable artinya value didalamnya dapat berubah - berubah namun jika nilai tersebut tidak akan pernah berubah dari mulai dia dibuat disebut dengan immutable/constanta. 
 
 contoh immutable:
-
 ```
 double PHI = 3.14
+int HOURS_PER_DAY = 24
 ```
 
-int HOURS_PER_DAY = 24
-
 contoh mutable:
-
+```
 int result = 0;
+```
 
 ### Bagian - bagian variable
 * Nama Variable
@@ -28,4 +27,3 @@ Setiap variable memiliki tipe data, tipe data ini menunjukan ukuran seberapa bes
 Jika pada variable kita dapat menyimpan hanya satu buah nilai, namun dengan menggunakan array kita menyimpan beberapa nilai dengan tipe yang sama sekaligus dalam satu tempat. Untuk mengakses sebuah nilai dalam sebuah array kita menggunakan indeks
 
 ## Function or Procedure
-
