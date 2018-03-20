@@ -74,3 +74,37 @@ CLOSE(File_A)
 CLOSE(File_B)
 CLOSE(File_C) 
 ```
+```
+Judul: Algoritma Pemisahan dengan pemenggalan (NIP < 100 atau NIP >=200)  
+Kamus :
+Type Rekaman:<NIP : integer, GOL : Char > 
+File_Pegawai : Sequential File of
+         (*) RekPeg : Rekaman
+         (1) : <0,’’> 
+File_B : Sequential File of   
+         (*) RekB : Rekaman  
+         (1) : <0,’’> 
+File_C : Sequential File of
+         (*) RekC : Rekaman
+         (1) : <0,’’> 
+EOF : Boolean (True jika RekPeg = <0,’’>) 
+Algoritma : 
+OPEN(File_Pegawai,RekPeg)
+REWRITE(File_B)
+REWRITE(File_C)
+IF EOF(File_Pegawai)
+THEN Output “File Kosong” 
+ELSE
+     REPEAT
+           IF (RekPeg.NIP < 100)
+           THEN
+                WRITE(File_B,RekPeg)
+           ELSE
+                WRITE(File_C,RekPeg)
+           END IF
+           READ(File_Pegawai,RekPeg)
+     UNTIL EOF(File_Pegawai)
+CLOSE(File_Pegawai)
+CLOSE(File_B)
+CLOSE(File_C)
+```
