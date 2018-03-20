@@ -17,8 +17,8 @@ Proses pemisahan satu buah file menjadi dua buah file atau lebih dengan susunan 
 
 ## Algoritma
 ```
-**Judul: Algoritma Spliting**
-**Kamus : **
+Judul: Algoritma Spliting
+Kamus :
 Type Rekaman:<nilai : integer> 
 File_A : Sequential File of   
          (*) RekA : Rekaman  
@@ -27,7 +27,7 @@ File_B : Sequential File of
          (*) RekB : Rekaman  
          (1) : <0> 
 EOF : Boolean (True jika Nilai = 0) 
-**Algoritma : **
+Algoritma : 
 {Menyiapkan file_Nilai untuk di baca}   
 REWRITE(File_A, RekA)    
 OPEN(File_B, RekB)    
