@@ -22,17 +22,17 @@ OPEN(ArsipLama, RekLama)
 OPEN(ArsipBaru, RekBaru)
 REWRITE(ArsipUpdate,RekUpdate) 
  
-IF EOF 
-THEN ("Kasus-kosong") 
+IF (EOF(ArsipLama) AND EOF(ArsipBaru)) THEN 
+     ("Kasus-kosong") 
 ELSE   
 {baca record pertama pada ArsipLama dan ArsipBaru}  
      READ(ArsipLama,RekLama) 
      READ(ArsipBaru,RekBaru)
      WHILE (NOT EOF(ArsipLama) AND NOT EOF(ArsipBaru)) DO
          IF (RekLama.KeyIn=RekBaru.KeyIn) THEN 
-              RekUpdate.KeyIn <- RekBaru.KeyIn {atau}    
-              RekUpdate.KeyIn <- RekLama.KeyIn
-              RekUpdate.ValIn <- {hasil proses RekLama dan RekBaru} 
+              RekUpdate.KeyIn <- RekBaru.KeyIn    
+       {atau} RekUpdate.KeyIn <- RekLama.KeyIn
+              RekUpdate.ValIn <- RekUpdate.KeyIn 
               WRITE(ArsipUpdate,RekUpdate) 
               READ(ArsipLama,RekLama) 
               READ(ArsipBaru,RekBaru)
