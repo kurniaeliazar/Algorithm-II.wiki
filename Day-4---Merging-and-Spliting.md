@@ -19,3 +19,14 @@ Proses pemisahan satu buah file menjadi dua buah file atau lebih dengan susunan 
 ```
 Judul: Algoritma Spliting
 ```
+```
+Kamus : 
+Type Rekaman:<nilai : integer> 
+File_A : Sequential File of   
+####### (*) RekA : Rekaman  
+####### (1) : <0> 
+File_B : Sequential File of   
+####### (*) RekB : Rekaman  
+####### (1) : <0> 
+EOF : Boolean (True jika Nilai = 0) 
+```
