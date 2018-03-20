@@ -44,17 +44,17 @@ ELSE
               READ(ArsipBaru,RekBaru) 
          ENDIF   
          ENDIF  
-      ENDWHILE
+     ENDWHILE
 
-      WHILE (NOT EOF(ArsipLama)) DO   
-           WRITE(ArsipUpdate,RekLama) 
-           READ(ArsipLama,RekLama)
-      ENDWHILE 
+     WHILE (NOT EOF(ArsipLama)) DO   
+         WRITE(ArsipUpdate,RekLama) 
+         READ(ArsipLama,RekLama)
+     ENDWHILE 
 
-      WHILE (NOT EOF(ArsipBaru)) DO   
-           WRITE(ArsipUpdate,RekBaru)  
-           READ(ArsipBaru,RekBaru)
-      ENDWHILE 
+     WHILE (NOT EOF(ArsipBaru)) DO   
+         WRITE(ArsipUpdate,RekBaru)  
+         READ(ArsipBaru,RekBaru)
+     ENDWHILE 
 ENDIF 
 CLOSE(ArsipLama) 
 CLOSE(ArsipBaru) 
