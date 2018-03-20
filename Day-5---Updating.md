@@ -3,10 +3,10 @@ Updating
 ```
 Judul: Algoritma Updating data pada file sequential  
 Kamus :
-{Keytype adalah suatu type dari kunci rekaman, Valtype adalah type dari harga rekaman} 
+{Keytype adalah suatu type dari kunci rekaman,Valtype adalah type dari harga rekaman} 
 {Keytype dan Valtype harus terdefinisi } 
 
-type rekaman  :  < KeyIn : Keytype,  ValIn : Valtype > {KeyIn : kunci, ValIn : harga lain yang direkam}
+type rekaman  :  < KeyIn : Keytype,  ValIn : Valtype > {KeyIn: kunci, ValIn: harga lain yang direkam}
 ArsipLama, ArsipBaru : SEQFILE of
     {input terurut menurut kunci}
     (*)RekLama,RekBaru : rekaman
