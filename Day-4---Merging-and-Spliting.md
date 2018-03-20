@@ -14,3 +14,8 @@ Proses penggabungan dua buah file atau lebih menjadi satu buah file dengan susun
 Proses pemisahan satu buah file menjadi dua buah file atau lebih dengan susunan tertentu (berdasarkan kunci)
 - Splitting dengan Pemenggalan
 - Splitting dengan Pengelompokan
+
+## Algoritma
+```
+Judul: Algoritma Spliting
+```
