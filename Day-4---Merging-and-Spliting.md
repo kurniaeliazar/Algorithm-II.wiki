@@ -17,7 +17,7 @@ Proses pemisahan satu buah file menjadi dua buah file atau lebih dengan susunan 
 
 ## Algoritma
 ```
-Judul: Algoritma Spliting
+Judul: Algoritma Merging File A dengan File B, disimpan di File A 
 Kamus :
 Type Rekaman:<nilai : integer> 
 File_A : Sequential File of   
@@ -38,4 +38,6 @@ REPEAT
       WRITE (File_A,RekB)        
       READ(File_B,RekB)   
 UNTIL EOF(File_B) 
+CLOSE(File_A) {Tutup file}     
+CLOSE(File_B) 
 ```
