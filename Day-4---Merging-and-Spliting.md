@@ -42,7 +42,7 @@ CLOSE(File_A) {Tutup file}
 CLOSE(File_B) 
 ```
 ```
-Judul: Algoritma Merging File A dengan File B, disimpan di File A 
+Judul: Algoritma Merging Versi OR 
 Kamus :
 Type Rekaman:<nilai : integer> 
 File_A : Sequential File of   
@@ -50,19 +50,27 @@ File_A : Sequential File of
          (1) : <0> 
 File_B : Sequential File of   
          (*) RekB : Rekaman  
+         (1) : <0>
+File_C : Sequential File of
+         (*) RekC : Rekaman
          (1) : <0> 
 EOF : Boolean (True jika Nilai = 0) 
 Algoritma : 
-{Menyiapkan file_Nilai untuk di baca}   
-REWRITE(File_A, RekA)    
-OPEN(File_B, RekB)    
-IF EOF(file_B)   
-THEN Output “File Kosong”   
-ELSE   
-REPEAT        
-      WRITE (File_A,RekB)        
-      READ(File_B,RekB)   
-UNTIL EOF(File_B) 
-CLOSE(File_A) {Tutup file}     
-CLOSE(File_B) 
+OPEN(File_A,RekA)
+OPEN(File_B,RekB)
+REWRITE(File_C)
+      WHILE not EOF(File_A) OR not EOF(File_B)
+      DO
+         IF (RekA.Nilai < RekB.Nilai)
+         THEN
+              WRITE(File_C,RekA)
+              READ(File_A,RekA)
+         ELSE
+              WRITE(File_C,RekB)
+              READ(File_B,RekB)
+         END IF
+      END WHILE
+CLOSE(File_A)
+CLOSE(File_B)
+CLOSE(File_C) 
 ```
