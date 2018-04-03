@@ -1,8 +1,14 @@
 Recursive
-##DEFINISI REKURSIF 
+## Definisi
  
-Rekursif berarti suatu proses yang memanggil dirinya sendiri. Dalam rekursif sebenarnya terkandung  pengertian prosedur atau fungsi. Rekursif merupakan teknik pemrograman yang penting, dan beberapa bahasa pemrograman mendukung keberadaan proses rekursif ini. 
-Pemanggilan prosedur atau fungsi ke dirinya sendiri bisa berarti proses yang mungkin berulang yang tidak bisa diketahui kapan akan berakhir. Dalam pemakaian sehari-hari, rekursif merupakan teknik pemrograman yang berdayaguna untuk digunakan pada pekerjaan pemrograman dengan mengeksperisikannya ke dalam suku-suku dari program lain dengan menambahkan langkah-langkah sejenis. 
+Rekursif berarti suatu proses yang memanggil dirinya sendiri. Dalam rekursif sebenarnya terkandung  
+pengertian prosedur atau fungsi. Rekursif merupakan teknik pemrograman yang penting, dan beberapa 
+bahasa pemrograman mendukung keberadaan proses rekursif ini. 
+Pemanggilan prosedur atau fungsi ke dirinya sendiri bisa berarti proses yang mungkin berulang yang 
+tidak bisa diketahui kapan akan berakhir. Dalam pemakaian sehari-hari, rekursif merupakan teknik 
+pemrograman yang berdayaguna untuk digunakan pada pekerjaan pemrograman dengan mengeksperisikannya 
+ke dalam suku-suku dari program lain dengan menambahkan langkah-langkah sejenis. 
+
 ## Algoritma
 ```
 Judul   : Fungsi Untuk menghitung bilangan faktorial dengan cara rekursif 
