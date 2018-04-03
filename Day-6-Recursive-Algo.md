@@ -1,9 +1,10 @@
 Recursive
 ## Algoritma
 ```
-Judul   :Fungsi Untuk menghitung bilangan faktorial dengan cara rekursif 
+Judul   : Fungsi Untuk menghitung bilangan faktorial dengan cara rekursif 
 Kamus   : N : integer {nilai yang akan diinput} 
-          FAKT : integer {nama fungsi sekaligus sebagai variabel penampung hasil perhitungan faktorial} 
+          FAKT : integer {nama fungsi sekaligus sebagai variabel penampung 
+                 hasil perhitungan faktorial} 
 Algoritma : 
 Function FAKT(N : integer):integer; 
         if  N = 0 then    
