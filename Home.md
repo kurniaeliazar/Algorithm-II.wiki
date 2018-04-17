@@ -9,3 +9,5 @@ https://github.com/haseebr/competitive-programming/blob/master/Materials/The%20A
 http://www.comp.nus.edu.sg/~stevenha/myteaching/competitive_programming/cp1.pdf
 
 https://visualgo.net/en
+
+https://danangjunaedi.wordpress.com/category/perkuliahan/algoritma-pemrograman-ii/
